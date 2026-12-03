@@ -27,7 +27,7 @@
 
 #### 1. Клонирование репозитория:
 ```sh
-git clone https://github.com
+git clone https://github.com/safarov-nm/go-url-shortener.git
 cd go-url-shortener
 ```
 
@@ -35,7 +35,7 @@ cd go-url-shortener
 ```sh
 docker compose up --build
 ```
-*(При сборке автоматически запускаются юнит-тесты `go test ./...`, применяются SQL-миграции PostgreSQL и поднимается API на порту `8080`)*
+*(**Важно: убедитесь, что у Вас установлен Docker.** И ещё. При сборке автоматически запускаются юнит-тесты `go test ./...`, применяются SQL-миграции PostgreSQL и поднимается API на порту `8080`)*
 
 #### 3. Остановка сервисов:
 ```sh
